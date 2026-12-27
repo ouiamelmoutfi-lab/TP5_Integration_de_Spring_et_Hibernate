@@ -23,23 +23,7 @@ TP5_Spring_Hibernate/
     └── 03-mariadb.png
 ```
 
-## Configuration
 
-Variables d'environnement utilisées dans `src/main/resources/application.properties` (aucun secret stocké dans le dépôt) :
-
-```powershell
-$env:TP_DB_USER = "root"
-$env:TP_DB_PASSWORD = ""
-$env:TP_DB_URL = "jdbc:mariadb://localhost:3306/tp5_spring"
-```
-
-## Exécution
-
-```powershell
-mvn clean compile
-mvn exec:java -Dexec.mainClass=TestHibernate
-mvn exec:java -Dexec.mainClass=Presentation2
-```
 
 ## Vérifier la configuration (`TestHibernate`)
 
